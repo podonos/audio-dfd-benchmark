@@ -24,7 +24,7 @@ Last updated: **November 2026**. Updated monthly. This update adds the two [tele
 | 3 | **[Fennura](https://fennura.ai)** | 4524 | 0.0% | 99.82% | 0.998 | 0.0% | 0.3% | 292 | 0.063 |
 | 4 | **[Whispeak](https://whispeak.io)** | 4524 | 0.0% | 99.73% | 0.997 | 0.1% | 0.4% | 450 | 0.15 |
 | 5 | **[deetech.ai](https://deetech.ai)** | 4524 | 0.0% | 99.56% | 0.996 | 0.4% | 0.4% | 50 | 0.019 |
-| 6 | **[Shama AI](https://www.shama.ai)** | 4515 | 0.2% | 99.51% | 0.995 | 0.3% | 0.7% | 11 | 0.0030 |
+| 6 | **[Shama AI VoiceDome®](https://www.shama.ai)** | 4515 | 0.2% | 99.51% | 0.995 | 0.3% | 0.7% | 11 | 0.0030 |
 | 7 | **[Resemble DETECT-World](https://www.resemble.ai)** | 4524 | 0.0% | 99.47% | 0.995 | 0.7% | 0.4% | 399 | 0.12 |
 | 8 | **[Pella Research](https://pellaresearch.com)** † | 4524 | 0.0% | 99.47% | 0.995 | 0.2% | 0.8% | 109 | 0.037 |
 | 9 | **[Hiya](https://www.hiya.com)** | 4420 | 2.3% | 99.14% | 0.991 | 0.5% | 1.2% | 31 | 0.011 |
@@ -97,11 +97,11 @@ The vendor submitted the 99.47 % result as the public `pellav3` checkpoint, whic
 
 **Commercial systems.** Seventeen clear 95 %. Pick by which error costs you more.
 
-- **The top is tight.** Neural Defend's Arcas 290M and 90M lead at 99.93 %, three errors each in 4,524 files, and six more systems sit within half a point: Fennura, Whispeak, deetech.ai, Shama AI, DETECT-World and Pella Research.
+- **The top is tight.** Neural Defend's Arcas 290M and 90M lead at 99.93 %, three errors each in 4,524 files, and six more systems sit within half a point: Fennura, Whispeak, deetech.ai, Shama AI VoiceDome, DETECT-World and Pella Research.
 - **Fennura is submitted as a CPU-only, on-device detector**, with no GPU at inference. That is the vendor's description; Podonos scored the labels but did not run the system and cannot attest to the hardware.
 - **Conservative by design:** Corsound and Hive rarely false-flag but miss 23.1 % and 30.5 % of the fakes they score. Both are the shape you want when a false accusation is the expensive error.
 - **Reality Defender false-flags 53.7 % of the real audio it accepted** (1,009 of 1,878 clips). It declined a further 384 real clips, so that is 44.6 % of all the real audio in the set. Its RTF of 1.52 is the highest measured; Karna Verify, at 1.01, is the only other row above 1.0.
-- **Coverage is not uniform.** Corsound declines 14.3 % of files, Reality Defender 17.2 %, Hiya 2.3 % and Shama AI 0.2 % (9 files), mostly clips under ~1.5 s, so those rows are scored on a different subset from the rest and are not directly comparable to a full-coverage row.
+- **Coverage is not uniform.** Corsound declines 14.3 % of files, Reality Defender 17.2 %, Hiya 2.3 % and Shama AI VoiceDome 0.2 % (9 files), mostly clips under ~1.5 s, so those rows are scored on a different subset from the rest and are not directly comparable to a full-coverage row.
 - **NII Synthetiq Audio** is licensed commercially by the Yamagishi Lab at NII rather than sold as a public API; its latency was measured by the lab on an H100.
 
 Caveats that change how a row should be read:
@@ -285,7 +285,7 @@ These 22 entries come from 20 vendors, since Resemble and Neural Defend each app
 | 3 | [**Fennura**](https://fennura.ai) | On-device detector, CPU-only inference (November 2026 model) | https://fennura.ai |
 | 4 | [**Whispeak**](https://whispeak.io) | Voice Biometric Authentication (anti-spoofing), v8.1 | https://whispeak.io/voice-authentication/ |
 | 5 | [**deetech.ai**](https://deetech.ai) | Audio deepfake detector (v2), also offered as [deetech.au](https://deetech.au) | https://deetech.ai |
-| 6 | [**Shama AI**](https://www.shama.ai) | Lightweight proprietary model, trained from scratch | https://www.shama.ai |
+| 6 | [**Shama AI**](https://www.shama.ai) | VoiceDome®, a lightweight proprietary model trained from scratch | https://www.shama.ai |
 | 7 | [**Resemble AI**](https://www.resemble.ai) | DETECT-World | https://docs.resemble.ai/detect |
 | 8 | [**Pella Research**](https://pellaresearch.com) | pellav3, hosted API + open weights (Pella Community License) | https://pellaresearch.com · [weights](https://huggingface.co/Sadanie/pellav3-audio-deepfake-detector) |
 | 9 | [**Hiya**](https://www.hiya.com) | Synthetic voice detection | https://www.hiya.com |
