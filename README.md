@@ -10,42 +10,48 @@ A neutral, public benchmark for evaluating audio deepfake detection systems on a
 
 ## Leaderboard
 
-Last updated: **October 2026**. Updated monthly.
+Last updated: **November 2026**. Updated monthly. This update adds the two [telephony leaderboards](#telephony-leaderboards).
 
 ![Leaderboard: Accuracy](images/leaderboard_accuracy.png)
 
-**28 systems** published: 18 commercial entries (**bold**) from 16 vendors, since Resemble and Neural Defend each appear twice, and 11 systems whose weights you can download (Pella Research is counted in both), sorted by accuracy. **Pella Research** is a commercial provider that also open-sourced its model (MIT), so it appears among the commercial entries while its weights stay downloadable. **NII** appears twice for two separate systems: Synthetiq Audio is licensed commercially, AntiDeepfake is an open-weights research release.
+**32 systems** published: 22 commercial entries (**bold**) from 20 vendors, since Resemble and Neural Defend each appear twice, and 11 systems whose weights you can download (Pella Research is counted in both), sorted by accuracy. **Pella Research** is a commercial provider that also publishes its model's weights (pellav3, under its own community licence), so it appears among the commercial entries while its weights stay downloadable. **NII** appears twice for two separate systems: Synthetiq Audio is licensed commercially, AntiDeepfake is an open-weights research release. Fennura, Whispeak and Pella Research each submitted a new model this month, which replaces its earlier row.
 
+<!-- leaderboard:studio:begin -->
 | # | System | N | Rej% | Acc% | F1 | FPR% | FNR% | Lat(ms) | RTF |
 |---|--------|---|------|------|-----|------|------|---------|-----|
 | 1 | **[Neural Defend Arcas 290M](https://neuraldefend.com)** | 4524 | 0.0% | **99.93%** | 0.999 | 0.1% | 0.0% | 118 | 0.041 |
 | 2 | **[Neural Defend Arcas 90M](https://neuraldefend.com)** | 4524 | 0.0% | **99.93%** | 0.999 | 0.1% | 0.0% | 89 | 0.030 |
-| 3 | **[deetech.ai](https://deetech.ai)** | 4524 | 0.0% | 99.56% | 0.996 | 0.4% | 0.4% | 50 | 0.019 |
-| 4 | **[Resemble DETECT-World](https://www.resemble.ai)** | 4524 | 0.0% | 99.47% | 0.995 | 0.7% | 0.4% | 399 | 0.12 |
-| 5 | **[Hiya](https://www.hiya.com)** | 4420 | 2.3% | 99.14% | 0.991 | 0.5% | 1.2% | 31 | 0.011 |
-| 6 | **[Fennura](https://fennura.ai)** | 4524 | 0.0% | 98.63% | 0.986 | 1.2% | 1.5% | 553 | 0.14 |
-| 7 | **[Raid AI](https://raidxai.com)** | 4524 | 0.0% | 98.54% | 0.985 | 1.9% | 1.0% | 93 | 0.033 |
-| 8 | **[Aurigin AI](https://aurigin.ai)** § | 4524 | 0.0% | 98.21% | 0.982 | 2.4% | 1.1% | n/a | n/a |
-| 9 | **[Resemble AI](https://www.resemble.ai)** ‡ | 4524 | 0.0% | 98.05% | 0.981 | 2.5% | 1.4% | 1,164 | 0.40 |
-| 10 | **[Whispeak](https://whispeak.io)** | 4524 | 0.0% | 97.70% | 0.977 | 2.9% | 1.7% | 1,052 | 0.39 |
-| 11 | **[Momenta](https://momenta.network)** | 4524 | 0.0% | 97.46% | 0.975 | 2.3% | 2.8% | 42 | 0.011 |
-| 12 | **[Pella Research](https://pellaresearch.com)** † | 4524 | 0.0% | 95.82% | 0.959 | 5.5% | 2.8% | 57 | 0.021 |
-| 13 | **[Pindrop](https://www.pindrop.com)** | 4524 | 0.0% | 95.05% | 0.951 | 6.2% | 3.7% | 282 | 0.076 |
-| 14 | **[DetectifAI](https://detectif.ai)** | 4524 | 0.0% | 94.47% | 0.946 | 8.4% | 2.7% | 24 | 0.0084 |
-| 15 | **[NII Synthetiq Audio v0.8-Beta](https://yamagishilab.jp)** | 4524 | 0.0% | 89.57% | 0.892 | 6.6% | 14.2% | 91 | 0.024 |
-| 16 | **[Corsound AI](https://www.corsound.ai)** | 3875 | 14.3% | 87.79% | 0.865 | 1.0% | 23.1% | 180 | 0.035 |
-| 17 | **[Hive](https://thehive.ai)** ‡ | 4524 | 0.0% | 83.53% | 0.808 | 2.4% | 30.5% | 881 | 0.34 |
-| 18 | **[Reality Defender](https://www.realitydefender.com)** ‡ | 3745 | 17.2% | 71.27% | 0.770 | 53.7% | 3.6% | 5,718 | 1.52 |
-| 19 | [NII AntiDeepfake](https://huggingface.co/nii-yamagishilab/xls-r-2b-anti-deepfake) † | 4524 | 0.0% | 70.47% | 0.584 | 0.4% | 58.6% | 91 | 0.024 |
-| 20 | [Wav2Vec2 (2019 LA)](https://huggingface.co/Gustking/wav2vec2-large-xlsr-deepfake-audio-classification) | 4524 | 0.0% | 62.89% | 0.514 | 13.4% | 60.8% | 622 | 0.14 |
-| 21 | [AST (ASVspoof 5)](https://huggingface.co/MattyB95/AST-ASVspoof5-Synthetic-Voice-Detection) | 4524 | 0.0% | 56.83% | 0.657 | 69.0% | 17.4% | 5 | 0.0017 |
-| 22 | [Wav2Vec2 (2024 mix)](https://huggingface.co/garystafford/wav2vec2-deepfake-voice-detector) | 4524 | 0.0% | 55.55% | 0.499 | 33.1% | 55.8% | 219 | 0.056 |
-| 23 | [Deepfake-V2 (W2V2-base)](https://huggingface.co/MelodyMachine/Deepfake-audio-detection-V2) | 4524 | 0.0% | 53.03% | 0.162 | 3.1% | 90.9% | 94 | 0.027 |
-| 24 | [AST (VoxCelebSpoof)](https://huggingface.co/MattyB95/AST-VoxCelebSpoof-Synthetic-Voice-Detection) | 4524 | 0.0% | 50.99% | 0.048 | 0.5% | 97.5% | 8 | 0.0030 |
-| 25 | [RawNet2 (2019 LA)](https://huggingface.co/MattyB95/pre_trained_DF_RawNet2) | 4524 | 0.0% | 50.66% | 0.430 | 35.9% | 62.7% | 94 | 0.035 |
-| 26 | [LCNN-LFCC (2019 LA)](https://huggingface.co/MattyB95/pre_trained_DF_LFCC-LCNN) | 4524 | 0.0% | 50.00% | 0.667 | 100.0% | 0.0% | 23 | 0.0056 |
-| 27 | [AASIST (2019 LA)](https://github.com/clovaai/aasist) | 4524 | 0.0% | 48.17% | 0.486 | 52.6% | 51.1% | 322 | 0.11 |
-| 28 | [AASIST3 (ASVspoof 5)](https://huggingface.co/lab260/AASIST3) | 4524 | 0.0% | 47.63% | 0.029 | 6.3% | 98.4% | 363 | 0.13 |
+| 3 | **[Fennura](https://fennura.ai)** | 4524 | 0.0% | 99.82% | 0.998 | 0.0% | 0.3% | 292 | 0.063 |
+| 4 | **[Whispeak](https://whispeak.io)** | 4524 | 0.0% | 99.73% | 0.997 | 0.1% | 0.4% | 450 | 0.15 |
+| 5 | **[deetech.ai](https://deetech.ai)** | 4524 | 0.0% | 99.56% | 0.996 | 0.4% | 0.4% | 50 | 0.019 |
+| 6 | **[Shama AI](https://www.shama.ai)** | 4515 | 0.2% | 99.51% | 0.995 | 0.3% | 0.7% | 11 | 0.0030 |
+| 7 | **[Resemble DETECT-World](https://www.resemble.ai)** | 4524 | 0.0% | 99.47% | 0.995 | 0.7% | 0.4% | 399 | 0.12 |
+| 8 | **[Pella Research](https://pellaresearch.com)** † | 4524 | 0.0% | 99.47% | 0.995 | 0.2% | 0.8% | 109 | 0.037 |
+| 9 | **[Hiya](https://www.hiya.com)** | 4420 | 2.3% | 99.14% | 0.991 | 0.5% | 1.2% | 31 | 0.011 |
+| 10 | **[Raid AI](https://raidxai.com)** | 4524 | 0.0% | 98.54% | 0.985 | 1.9% | 1.0% | 93 | 0.033 |
+| 11 | **[Aurigin AI](https://aurigin.ai)** § | 4524 | 0.0% | 98.21% | 0.982 | 2.4% | 1.1% | n/a | n/a |
+| 12 | **[Resemble AI](https://www.resemble.ai)** ‡ | 4524 | 0.0% | 98.05% | 0.981 | 2.5% | 1.4% | 1,164 | 0.40 |
+| 13 | **[Spiron SynVoi](https://spiron.io)** | 4524 | 0.0% | 97.61% | 0.976 | 2.4% | 2.3% | 29 | 0.0076 |
+| 14 | **[Momenta](https://momenta.network)** | 4524 | 0.0% | 97.46% | 0.975 | 2.3% | 2.8% | 42 | 0.011 |
+| 15 | **[Spellbreaker v1](https://spellbreaker.ai)** | 4524 | 0.0% | 96.75% | 0.967 | 2.9% | 3.6% | 110 | 0.040 |
+| 16 | **[Karna Verify](https://www.projectkarna.com)** | 4524 | 0.0% | 95.47% | 0.955 | 5.4% | 3.7% | 3,764 | 1.01 |
+| 17 | **[Pindrop](https://www.pindrop.com)** | 4524 | 0.0% | 95.05% | 0.951 | 6.2% | 3.7% | 282 | 0.076 |
+| 18 | **[DetectifAI](https://detectif.ai)** | 4524 | 0.0% | 94.47% | 0.946 | 8.4% | 2.7% | 24 | 0.0084 |
+| 19 | **[NII Synthetiq Audio v0.8-Beta](https://yamagishilab.jp)** | 4524 | 0.0% | 89.57% | 0.892 | 6.6% | 14.2% | 91 | 0.024 |
+| 20 | **[Corsound AI](https://www.corsound.ai)** | 3875 | 14.3% | 87.79% | 0.865 | 1.0% | 23.1% | 180 | 0.035 |
+| 21 | **[Hive](https://thehive.ai)** ‡ | 4524 | 0.0% | 83.53% | 0.808 | 2.4% | 30.5% | 881 | 0.34 |
+| 22 | **[Reality Defender](https://www.realitydefender.com)** ‡ | 3745 | 17.2% | 71.27% | 0.770 | 53.7% | 3.6% | 5,718 | 1.52 |
+| 23 | [NII AntiDeepfake](https://huggingface.co/nii-yamagishilab/xls-r-2b-anti-deepfake) † | 4524 | 0.0% | 70.47% | 0.584 | 0.4% | 58.6% | 91 | 0.024 |
+| 24 | [Wav2Vec2 (2019 LA)](https://huggingface.co/Gustking/wav2vec2-large-xlsr-deepfake-audio-classification) | 4524 | 0.0% | 62.89% | 0.514 | 13.4% | 60.8% | 622 | 0.14 |
+| 25 | [AST (ASVspoof 5)](https://huggingface.co/MattyB95/AST-ASVspoof5-Synthetic-Voice-Detection) | 4524 | 0.0% | 56.83% | 0.657 | 69.0% | 17.4% | 5 | 0.0017 |
+| 26 | [Wav2Vec2 (2024 mix)](https://huggingface.co/garystafford/wav2vec2-deepfake-voice-detector) | 4524 | 0.0% | 55.55% | 0.499 | 33.1% | 55.8% | 219 | 0.056 |
+| 27 | [Deepfake-V2 (W2V2-base)](https://huggingface.co/MelodyMachine/Deepfake-audio-detection-V2) | 4524 | 0.0% | 53.03% | 0.162 | 3.1% | 90.9% | 94 | 0.027 |
+| 28 | [AST (VoxCelebSpoof)](https://huggingface.co/MattyB95/AST-VoxCelebSpoof-Synthetic-Voice-Detection) | 4524 | 0.0% | 50.99% | 0.048 | 0.5% | 97.5% | 8 | 0.0030 |
+| 29 | [RawNet2 (2019 LA)](https://huggingface.co/MattyB95/pre_trained_DF_RawNet2) | 4524 | 0.0% | 50.66% | 0.430 | 35.9% | 62.7% | 94 | 0.035 |
+| 30 | [LCNN-LFCC (2019 LA)](https://huggingface.co/MattyB95/pre_trained_DF_LFCC-LCNN) | 4524 | 0.0% | 50.00% | 0.667 | 100.0% | 0.0% | 23 | 0.0056 |
+| 31 | [AASIST (2019 LA)](https://github.com/clovaai/aasist) | 4524 | 0.0% | 48.17% | 0.486 | 52.6% | 51.1% | 322 | 0.11 |
+| 32 | [AASIST3 (ASVspoof 5)](https://huggingface.co/lab260/AASIST3) | 4524 | 0.0% | 47.63% | 0.029 | 6.3% | 98.4% | 363 | 0.13 |
+<!-- leaderboard:studio:end -->
 
 **Legend**:
 - **N**: number of evaluated audio files
@@ -71,7 +77,7 @@ Ranking everything together buries one result: **of the 11 systems here whose we
 
 | # | Open-weights system | Acc% | F1 | License |
 |---|---------------------|------|-----|---------|
-| 1 | **[Pella Research: pellav2](https://huggingface.co/Sadanie/pellav2-audio-deepfake-detector)** | **95.82%** | 0.959 | MIT |
+| 1 | **[Pella Research: pellav3](https://huggingface.co/Sadanie/pellav3-audio-deepfake-detector)** | **99.47%** | 0.995 | **Pella Community License** (free below $5M annual revenue, a commercial licence above that; gated download) |
 | 2 | [NII AntiDeepfake](https://huggingface.co/nii-yamagishilab/xls-r-2b-anti-deepfake) | 70.47% | 0.584 | **CC BY-NC-SA-4.0** (non-commercial) |
 | 3 | [Wav2Vec2 (2019 LA)](https://huggingface.co/Gustking/wav2vec2-large-xlsr-deepfake-audio-classification) | 62.89% | 0.514 | Apache-2.0 |
 | 4 | [AST (ASVspoof 5)](https://huggingface.co/MattyB95/AST-ASVspoof5-Synthetic-Voice-Detection) | 56.83% | 0.657 | BSD-3-Clause |
@@ -83,31 +89,33 @@ Ranking everything together buries one result: **of the 11 systems here whose we
 | 10 | [AASIST (2019 LA)](https://github.com/clovaai/aasist) | 48.17% | 0.486 | MIT |
 | 11 | [AASIST3 (ASVspoof 5)](https://huggingface.co/lab260/AASIST3) | 47.63% | 0.029 | **CC BY-NC-ND-4.0** (non-commercial; the model card's metadata tag says BY-NC-4.0, its own licence text says BY-NC-ND-4.0) |
 
-The 95.82 % figure was produced by the public `pellav2` checkpoint, confirmed by the vendor. **Two are non-commercial: NII AntiDeepfake (CC BY-NC-SA-4.0) and AASIST3 (CC BY-NC-ND-4.0)**; the rest permit commercial use. Check each model card yourself before relying on this column.
+The vendor submitted the 99.47 % result as the public `pellav3` checkpoint, which replaces `pellav2` (95.82 % in October). **Two are non-commercial: NII AntiDeepfake (CC BY-NC-SA-4.0) and AASIST3 (CC BY-NC-ND-4.0)**, and pellav3 needs a commercial licence once a company's revenue reaches $5M a year; the rest permit commercial use. Check each model card yourself before relying on this column.
 
-**Pella Research leads the next open model by 25.4 percentage points** and is the only downloadable system to clear the 95 % bar. Nothing above it on the main board publishes weights, so if you need a model you can inspect or run yourself, the practical choice set is one deep. Pella sells a hosted API too; the open weights are in addition, not instead.
+**Pella Research leads the next open model by 29.0 percentage points** and is the only downloadable system to clear the 95 % bar. Nothing above it on the main board publishes weights, so if you need a model you can inspect or run yourself, the practical choice set is one deep. Pella sells a hosted API too; the open weights are in addition, not instead.
 
 ### Observations
 
-**Commercial systems.** Thirteen clear 95 %. Pick by which error costs you more.
+**Commercial systems.** Seventeen clear 95 %. Pick by which error costs you more.
 
-- **The top is tight.** Neural Defend's Arcas 290M and 90M lead at 99.93 %, three errors each in 4,524 files. deetech.ai and DETECT-World follow within half a point.
+- **The top is tight.** Neural Defend's Arcas 290M and 90M lead at 99.93 %, three errors each in 4,524 files, and six more systems sit within half a point: Fennura, Whispeak, deetech.ai, Shama AI, DETECT-World and Pella Research.
 - **Fennura is submitted as a CPU-only, on-device detector**, with no GPU at inference. That is the vendor's description; Podonos scored the labels but did not run the system and cannot attest to the hardware.
 - **Conservative by design:** Corsound and Hive rarely false-flag but miss 23.1 % and 30.5 % of the fakes they score. Both are the shape you want when a false accusation is the expensive error.
-- **Reality Defender false-flags 53.7 % of the real audio it accepted** (1,009 of 1,878 clips). It declined a further 384 real clips, so that is 44.6 % of all the real audio in the set. Its RTF of 1.52 is the only measured value above 1.0.
-- **Coverage is not uniform.** Corsound declines 14.3 % of files, Reality Defender 17.2 % and Hiya 2.3 %, mostly clips under ~1.5 s, so those rows are scored on a different subset from the rest and are not directly comparable to a full-coverage row.
+- **Reality Defender false-flags 53.7 % of the real audio it accepted** (1,009 of 1,878 clips). It declined a further 384 real clips, so that is 44.6 % of all the real audio in the set. Its RTF of 1.52 is the highest measured; Karna Verify, at 1.01, is the only other row above 1.0.
+- **Coverage is not uniform.** Corsound declines 14.3 % of files, Reality Defender 17.2 %, Hiya 2.3 % and Shama AI 0.2 % (9 files), mostly clips under ~1.5 s, so those rows are scored on a different subset from the rest and are not directly comparable to a full-coverage row.
 - **NII Synthetiq Audio** is licensed commercially by the Yamagishi Lab at NII rather than sold as a public API; its latency was measured by the lab on an H100.
 
-Two caveats change how a row should be read:
+Caveats that change how a row should be read:
 
-- **Pella Research's latency does not scale with clip length**, which is the signature of a fixed-length analysis window rather than a full-file read, so its RTF is not comparable to systems that read the whole clip. We did not run Pella ourselves and make no claim about its internals. The AASIST and RawNet2 runners here also score a fixed ~4-second window, taken from the start of the clip and zero-padded when the clip is shorter, so their RTF is not comparable either.
+- **Spiron SynVoi scored every clip here**, including the roughly half under 4 seconds that its production web service declines. Otherwise, the vendor reports, it is the production model and threshold.
+- **Karna Verify is a mixture of experts** that runs Karna's own model alongside Pella's open `pellav2` weights. Its latency is end-to-end on CPU for both experts, which puts its RTF at about 1.0.
+- **The AASIST and RawNet2 runners here score a fixed ~4-second window**, taken from the start of the clip and zero-padded when the clip is shorter, so their RTF is not comparable to systems that read the whole clip.
 - **Aurigin AI submitted no timing data**, so it has no Lat(ms) or RTF and is absent from the scatter plot.
 
 **Open-source baselines: none of the nine legacy checkpoints generalize to modern TTS.** All nine sit in the 47.6–62.9 % band regardless of training era; ASVspoof 2019 LA and the newer ASVspoof 5 / VoxCelebSpoof models collapse alike on current voice cloning. Several are degenerate and call almost everything real: AST (VoxCelebSpoof), AASIST3 and Deepfake-V2. LCNN-LFCC emits a single class under our runner's fixed decision threshold, which sits outside the score range the checkpoint actually produces, so its 50.00 % reflects our harness rather than the model.
 
-**Stale training data is the problem, not open weights.** The two open-weights models trained on current synthesis both clear that band: [pellav2](#open-weights-leaderboard) and [NII AntiDeepfake](#open-weights-leaderboard). AntiDeepfake pairs one of the lowest false-positive rates on the board, 0.4 %, with an FNR of 58.6 %: it almost never false-flags real audio and misses close to 6 fakes in 10. That reads as a deliberate operating point rather than a failure to train.
+**Stale training data is the problem, not open weights.** The two open-weights models trained on current synthesis both clear that band: [pellav3](#open-weights-leaderboard) and [NII AntiDeepfake](#open-weights-leaderboard). AntiDeepfake pairs a low false-positive rate, 0.4 %, with an FNR of 58.6 %: it almost never false-flags real audio and misses close to 6 fakes in 10. That reads as a deliberate operating point rather than a failure to train.
 
-**Latency / RTF.** Mixed provenance, not measured on common hardware, so treat small differences as noise. Of the 27 systems with a measured RTF, all run faster than real time except Reality Defender; Aurigin AI submitted no timing data, so it has none. Several open-source models are faster still, AST at ~5 ms, but they run locally with no network hop, and at near-random accuracy that speed buys little.
+**Latency / RTF.** Mixed provenance, not measured on common hardware, so treat small differences as noise. Of the 31 systems with a measured RTF, all run faster than real time except Reality Defender and Karna Verify (1.01); Aurigin AI submitted no timing data, so it has none. Several open-source models are faster still, AST at ~5 ms, but they run locally with no network hop, and at near-random accuracy that speed buys little.
 
 ### Error Profile
 
@@ -127,7 +135,7 @@ Two caveats change how a row should be read:
   - [VCTK](https://datashare.ed.ac.uk/handle/10283/3443): 110 English speakers, multiple accents
   - [LJ Speech](https://keithito.com/LJ-Speech-Dataset/): single-speaker, ~24 hours of public-domain audiobook recordings
   - [LibriTTS train-clean-360](https://www.openslr.org/60/): ~191 hours, 904 speakers (the "360" names the LibriSpeech split it was rebuilt from, not its duration)
-- **Synthetic audio**: ~25 TTS / voice-cloning systems, both commercial APIs and open-weights models run locally, including [ElevenLabs](https://elevenlabs.io/) (commercial API), [Chatterbox](https://github.com/resemble-ai/chatterbox) and [F5-TTS](https://github.com/SWivid/F5-TTS) (open weights), and others. Chatterbox is released by Resemble AI, which also appears on the leaderboard at rows 4 and 9.
+- **Synthetic audio**: ~25 TTS / voice-cloning systems, both commercial APIs and open-weights models run locally, including [ElevenLabs](https://elevenlabs.io/) (commercial API), [Chatterbox](https://github.com/resemble-ai/chatterbox) and [F5-TTS](https://github.com/SWivid/F5-TTS) (open weights), and others. Chatterbox is released by Resemble AI, which also appears on the leaderboard at rows 7 and 12.
 - **Quality verification**: All synthetic audio is round-trip transcribed with [OpenAI Whisper](https://github.com/openai/whisper) to ensure the TTS system synthesized the intended utterance, before format conversion.
 
 See [`DATASET.md`](DATASET.md) for full construction details.
@@ -170,9 +178,39 @@ Codec pool: the 4G/5G mobile wideband codecs EVS-WB and AMR-WB (G.722.2), each a
 
 In both tracks the PESQ ordering is the expected one (higher bitrate and newer codecs score higher, and EVS edges AMR-WB at matched rates). Mean word-error rates stay low across the codec pool, so the clips remain intelligible after degradation and the detection task stays fair.
 
+### Telephony leaderboards
+
+Each track is scored against its own private labels, and listing is opt-in per track, so a system can appear on one track and not another. Lat(ms) and RTF are self-reported by each vendor.
+
+#### Narrowband, 8 kHz
+
+<!-- leaderboard:nb8k:begin -->
+| # | System | N | Rej% | Acc% | F1 | FPR% | FNR% | Lat(ms) | RTF |
+|---|--------|---|------|------|-----|------|------|---------|-----|
+| 1 | **[Neural Defend Arcas 90M](https://neuraldefend.com)** | 4524 | 0.0% | **98.94%** | 0.989 | 1.5% | 0.7% | 70 | 0.025 |
+| 2 | **[Fennura](https://fennura.ai)** | 4524 | 0.0% | 96.53% | 0.965 | 2.7% | 4.2% | 283 | 0.060 |
+| 3 | **[Whispeak](https://whispeak.io)** | 4524 | 0.0% | 96.51% | 0.964 | 0.2% | 6.8% | 439 | 0.15 |
+| 4 | **[Spellbreaker v1](https://spellbreaker.ai)** | 4524 | 0.0% | 79.44% | 0.789 | 17.9% | 23.2% | 110 | 0.040 |
+<!-- leaderboard:nb8k:end -->
+
+#### Wideband, 16 kHz
+
+<!-- leaderboard:wb16k:begin -->
+| # | System | N | Rej% | Acc% | F1 | FPR% | FNR% | Lat(ms) | RTF |
+|---|--------|---|------|------|-----|------|------|---------|-----|
+| 1 | **[Neural Defend Arcas 90M](https://neuraldefend.com)** | 4524 | 0.0% | **99.60%** | 0.996 | 0.4% | 0.4% | 82 | 0.029 |
+| 2 | **[Fennura](https://fennura.ai)** | 4524 | 0.0% | 99.38% | 0.994 | 0.2% | 1.0% | 282 | 0.060 |
+| 3 | **[Whispeak](https://whispeak.io)** | 4524 | 0.0% | 98.87% | 0.989 | 1.5% | 0.7% | 442 | 0.15 |
+| 4 | **[Karna Verify](https://www.projectkarna.com)** | 4524 | 0.0% | 90.16% | 0.907 | 16.1% | 3.6% | 3,865 | 0.99 |
+| 5 | **[Spellbreaker v1](https://spellbreaker.ai)** | 4524 | 0.0% | 85.94% | 0.869 | 21.2% | 6.9% | 145 | 0.053 |
+| 6 | **Saras Integrity** | 4524 | 0.0% | 84.55% | 0.849 | 18.1% | 12.8% | 427 | 0.15 |
+<!-- leaderboard:wb16k:end -->
+
+**Narrowband is the harder channel for every system listed on both tracks.** Against their studio scores, the top three lose under a point on wideband and about 1 to 3.3 points on narrowband; Spellbreaker v1 loses 10.8 and 17.3. Saras Integrity is listed without a link until its site is live.
+
 ### Submit your results
 
-Run your detector over a track's folder (filenames are `0.wav`, `1.wav`, ...) and submit a `predictions.csv` as described in [Submission Format](#submission-format) below. Each track is scored against its own private gold standard. The telephony leaderboards are planned for the November 2026 update; the studio leaderboard above is already live.
+Run your detector over a track's folder (filenames are `0.wav`, `1.wav`, ...) and submit a `predictions.csv` as described in [Submission Format](#submission-format) below. Each track is scored against its own private gold standard. Both telephony leaderboards are live from the November 2026 update.
 
 ---
 
@@ -238,28 +276,32 @@ Outputs the per-model breakdown including per-format accuracy and the leaderboar
 
 ### Commercial APIs
 
-These 18 entries come from 16 vendors, since Resemble and Neural Defend each appear twice. All offer a hosted detection API or a commercial licence; **Pella Research** additionally publishes its weights under MIT, and the **NII** Yamagishi Lab separately publishes the open-weights AntiDeepfake model, listed under [Open-source baselines](#open-source-baselines).
+These 22 entries come from 20 vendors, since Resemble and Neural Defend each appear twice. **Pella Research** additionally publishes its weights under its own community licence, and the **NII** Yamagishi Lab separately publishes the open-weights AntiDeepfake model, listed under [Open-source baselines](#open-source-baselines). Saras Integrity, listed on the wideband telephony track only, is not in this table.
 
 | Row | Vendor | Product / Model | Docs / Product page |
 |----:|--------|-----------------|---------------------|
 | 1 | [**Neural Defend**](https://neuraldefend.com) | Arcas 290M audio deepfake foundation model | https://neuraldefend.com |
 | 2 | [**Neural Defend**](https://neuraldefend.com) | Arcas 90M audio deepfake foundation model | https://neuraldefend.com |
-| 3 | [**deetech.ai**](https://deetech.ai) | Audio deepfake detector (v2), also offered as [deetech.au](https://deetech.au) | https://deetech.ai |
-| 4 | [**Resemble AI**](https://www.resemble.ai) | DETECT-World | https://docs.resemble.ai/detect |
-| 5 | [**Hiya**](https://www.hiya.com) | Synthetic voice detection | https://www.hiya.com |
-| 6 | [**Fennura**](https://fennura.ai) | On-device detector, CPU-only inference | https://fennura.ai |
-| 7 | [**Raid AI**](https://raidxai.com) | Audio deepfake detector | https://raidxai.com |
-| 8 | [**Aurigin AI**](https://aurigin.ai) | Apollo deepfake detection | https://docs.aurigin.ai |
-| 9 | [**Resemble AI**](https://www.resemble.ai) | DETECT-3B Omni, the previous generation | https://docs.resemble.ai/detect |
-| 10 | [**Whispeak**](https://whispeak.io) | Voice Biometric Authentication (anti-spoofing) | https://whispeak.io/voice-authentication/ |
-| 11 | [**Momenta**](https://momenta.network) | Audio deepfake detection | https://momenta.network |
-| 12 | [**Pella Research**](https://pellaresearch.com) | pellav2, hosted API + open weights (MIT) | https://pellaresearch.com · [weights](https://huggingface.co/Sadanie/pellav2-audio-deepfake-detector) |
-| 13 | [**Pindrop**](https://www.pindrop.com) | Pindrop Pulse | https://www.pindrop.com/product/pindrop-pulse/ |
-| 14 | [**DetectifAI**](https://detectif.ai) | Real-time audio deepfake detection | https://detectif.ai |
-| 15 | [**NII Yamagishi Lab**](https://yamagishilab.jp) | Synthetiq Audio v0.8-Beta, commercial licence | https://yamagishilab.jp |
-| 16 | [**Corsound AI**](https://www.corsound.ai) | Deepfake Detect | https://apis.corsound.ai/ |
-| 17 | [**Hive**](https://thehive.ai) | AI-generated audio detection | https://docs.thehive.ai/docs/ai-generated-audio-detection |
-| 18 | [**Reality Defender**](https://www.realitydefender.com) | RealAPI | https://docs.realitydefender.com |
+| 3 | [**Fennura**](https://fennura.ai) | On-device detector, CPU-only inference (November 2026 model) | https://fennura.ai |
+| 4 | [**Whispeak**](https://whispeak.io) | Voice Biometric Authentication (anti-spoofing), v8.1 | https://whispeak.io/voice-authentication/ |
+| 5 | [**deetech.ai**](https://deetech.ai) | Audio deepfake detector (v2), also offered as [deetech.au](https://deetech.au) | https://deetech.ai |
+| 6 | [**Shama AI**](https://www.shama.ai) | Lightweight proprietary model, trained from scratch | https://www.shama.ai |
+| 7 | [**Resemble AI**](https://www.resemble.ai) | DETECT-World | https://docs.resemble.ai/detect |
+| 8 | [**Pella Research**](https://pellaresearch.com) | pellav3, hosted API + open weights (Pella Community License) | https://pellaresearch.com · [weights](https://huggingface.co/Sadanie/pellav3-audio-deepfake-detector) |
+| 9 | [**Hiya**](https://www.hiya.com) | Synthetic voice detection | https://www.hiya.com |
+| 10 | [**Raid AI**](https://raidxai.com) | Audio deepfake detector | https://raidxai.com |
+| 11 | [**Aurigin AI**](https://aurigin.ai) | Apollo deepfake detection | https://docs.aurigin.ai |
+| 12 | [**Resemble AI**](https://www.resemble.ai) | DETECT-3B Omni, the previous generation | https://docs.resemble.ai/detect |
+| 13 | [**Spiron**](https://spiron.io) | SynVoi synthetic and cloned voice detection | https://spiron.io |
+| 14 | [**Momenta**](https://momenta.network) | Audio deepfake detection | https://momenta.network |
+| 15 | [**Spellbreaker**](https://spellbreaker.ai) | Spellbreaker v1 audio deepfake detector | https://spellbreaker.ai |
+| 16 | [**Project Karna**](https://www.projectkarna.com) | Karna Verify, a mixture of experts: Karna's own model plus the open pellav2 weights | https://www.projectkarna.com |
+| 17 | [**Pindrop**](https://www.pindrop.com) | Pindrop Pulse | https://www.pindrop.com/product/pindrop-pulse/ |
+| 18 | [**DetectifAI**](https://detectif.ai) | Real-time audio deepfake detection | https://platform.detectif.ai/docs/ |
+| 19 | [**NII Yamagishi Lab**](https://yamagishilab.jp) | Synthetiq Audio v0.8-Beta, commercial licence | https://yamagishilab.jp |
+| 20 | [**Corsound AI**](https://www.corsound.ai) | Deepfake Detect | https://apis.corsound.ai/ |
+| 21 | [**Hive**](https://thehive.ai) | AI-generated audio detection | https://docs.thehive.ai/docs/ai-generated-audio-detection |
+| 22 | [**Reality Defender**](https://www.realitydefender.com) | RealAPI | https://docs.realitydefender.com |
 
 ### Open-source baselines
 
@@ -328,6 +370,7 @@ The two telephony tracks use `0.wav`-style filenames; the studio track keeps eac
 - Submit your CSV files by the 20th of the month.
 - Every row must have `filename`, `label` and `latency_ms`. A file with any of them blank is not accepted.
 - One submission per company/team per month: one model, one CSV per track. We don't score multiple checkpoints or hyperparameter settings to find your best one.
+- A team's newer result replaces its earlier row on each track it is listed on.
 - Once we internally update the leaderboard, we share your results with you first, and you decide whether they go on the leaderboard. If you decline, they stay private.
 - If your submission is missing, please contact us.
 
